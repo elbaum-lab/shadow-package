@@ -24,8 +24,8 @@ py -3.13 -m venv .venv <br>
 (in CMD:)
 .\.venv\Scripts\activate.bat    
 (in Powershell:)
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.\.venv\Scripts\activate.ps1    (in Powershell)
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass <br>
+.\\.venv\Scripts\activate.ps1    
 
 
 pip3 install torch  --index-url https://download.pytorch.org/whl/cu126 <br>
